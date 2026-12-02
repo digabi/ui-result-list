@@ -24,7 +24,7 @@
     "@digabi/eslint-config": "^2.0.1",
     "@digabi/typescript-config": "^3.0.0",
     "@types/react": "^18.2.0",
-    "@typescript-eslint/eslint-plugin": "^6.2.1",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
     "@typescript-eslint/parser": "^6.2.1",
     "eslint": "^8.35.0",
     "eslint-config-prettier": "^10.1.8",
